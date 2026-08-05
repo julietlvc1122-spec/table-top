@@ -102,17 +102,13 @@ console.log(heal(10, 3, 9));
 function getProficiencyBonus(level, rank) {
   if (level === 1 && rank === "untrained") {
     return level + 0;
-  }
-  if (level === 2 && rank === "trained") {
+  } else if (level === 2 && rank === "trained") {
     return level + 2;
-  }
-  if (level === 3 && rank === "expert") {
+  } else if (level === 3 && rank === "expert") {
     return level + 4;
-  }
-  if (level === 4 && rank === "master") {
+  } else if (level === 4 && rank === "master") {
     return level + 6;
-  }
-  if (level === 5 && rank === "legendary") return level + 8;
+  } else if (level === 5 && rank === "legendary") return level + 8;
 }
 console.log(getProficiencyBonus(1, "untrained"));
 console.log(getProficiencyBonus(2, "trained"));
@@ -164,9 +160,9 @@ function getRemainingHp(maxHp, currentHp, damage) {
     return currentHp - damage;
   }
 }
-console.log("mah", getRemainingHp(20, 20, 45));
-console.log("meep", getRemainingHp(30, 20, 20));
-console.log("morp", getRemainingHp(20, 20, 10));
+console.log(getRemainingHp(20, 20, 45));
+console.log(getRemainingHp(30, 20, 20));
+console.log(getRemainingHp(20, 20, 10));
 /**
  * All creatures can see in bright light.
  * Creatures with low-light vision can also see in dim light.
